@@ -12,15 +12,18 @@ int main(void)
     Item items[5];
     Item *p =items ;
     int i;
+    int total;
+    int max_val;
+    int max_id;
     for (i = 0; i < 5; i++)
     {
         scanf("%d %d %d", &p ->id, &p ->price, &p ->qty);
         p++;
     }
 
-    int total = 0;
-    int max_val = p ->price * p ->qty;
-    int max_id = p ->id;
+    total = 0;
+    max_val = p ->price * p ->qty;
+    max_id = p ->id;
 
     for (i = 0; i < 5; i++)
     {
