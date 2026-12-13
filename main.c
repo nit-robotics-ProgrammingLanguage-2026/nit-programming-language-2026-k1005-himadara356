@@ -4,13 +4,13 @@ typedef struct {
     int id;
     int price;
     int qty;
-}  
-  p = Item;
+}  Items;
+
 
 int main(void)
 {
-    Item items[5];
-    Item *p =items ;
+    Items items[5];
+    Items *p =items ;
     int i;
     int total;
     int max_val;
@@ -20,7 +20,7 @@ int main(void)
         scanf("%d %d %d", &p ->id, &p ->price, &p ->qty);
         p++;
     }
-
+    p = items;
     total = 0;
     max_val = p ->price * p ->qty;
     max_id = p ->id;
