@@ -4,7 +4,8 @@ typedef struct {
     int id;
     int price;
     int qty;
-} Item;
+}  
+  p = Item;
 
 int main(void)
 {
